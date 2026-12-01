@@ -7,7 +7,7 @@ administración de Joomla. Desde esta interfaz se puede
 gestionar, configurar y controlar el contenido y el 
 funcionamiento de un sitio web.
 
-![Panel principal de Joomla](imagenes/panel-principal.png)
+![Panel principal de Joomla](imagenes/panelprincipal.png)
 
 ### ¿Qué se puede realizar desde esta pantalla?
 
